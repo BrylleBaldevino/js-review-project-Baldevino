@@ -1,1 +1,3 @@
-# JavaScript Review Project by Baldevino
+## Updated
+
+This project is updated from Windows using Git.
